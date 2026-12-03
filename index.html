@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>대한민국 우체국 | 국민과 함께하는 우정서비스 포털</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 상단 유틸리티 바 -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span class="top-badge">대한민국 정부 공공기관 · 과학기술정보통신부 우정사업본부</span>
+      <div class="top-links">
+        <a href="#tools">배송조회</a>
+        <span class="divider">|</span>
+        <a href="#tools">요금계산기</a>
+        <span class="divider">|</span>
+        <a href="#faq">고객센터 1588-1300</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 메인 헤더 -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="대한민국 우체국 포털 홈">
+        <img src="assets/post-logo.jpg" alt="대한민국 우체국 상징 로고" class="logo-img" />
+        <div class="logo-text">
+          <span class="logo-title">대한민국 우체국</span>
+          <span class="logo-sub">국민 정보전달 포털</span>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="주요 메뉴">
+        <a href="#services" class="nav-link">주요 업무</a>
+        <a href="#tools" class="nav-link">요금·배송조회</a>
+        <a href="#public-value" class="nav-link">공공·생활서비스</a>
+        <a href="#faq" class="nav-link">이용안내·FAQ</a>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="메뉴 열기" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- 모바일 드로어 메뉴 -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#services" class="mobile-nav-link">주요 업무</a>
+      <a href="#tools" class="mobile-nav-link">요금·배송조회</a>
+      <a href="#public-value" class="mobile-nav-link">공공·생활서비스</a>
+      <a href="#faq" class="mobile-nav-link">이용안내·FAQ</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 히어로 섹션 -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <span class="hero-pill">국민의 일상을 잇는 신뢰의 네트워크</span>
+          <h1>전국 어디서나 가장 가까운<br /><strong>우체국의 주요 업무</strong>를 안내합니다</h1>
+          <p class="hero-desc">
+            편지와 소포의 안전한 전달부터 서민을 위한 우체국 예금·보험,
+            그리고 복지등기·알뜰폰 등 공공 생활서비스까지 국민과 함께하는 우정서비스를 한눈에 확인하세요.
+          </p>
+          <div class="hero-actions">
+            <a href="#services" class="btn btn-primary">4대 주요 업무 보기</a>
+            <a href="#tools" class="btn btn-secondary">요금 계산 · 배송 조회</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-photo-wrap">
+            <img
+              src="assets/smiling-person.jpg"
+              alt="우체국 서비스를 이용하며 환하게 웃고 있는 국민"
+              class="hero-photo"
+            />
+            <div class="hero-logo-badge">
+              <img src="assets/post-logo.jpg" alt="대한민국 우체국 로고" />
+              <span>대한민국 우체국</span>
+            </div>
+          </div>
+
+          <div class="hero-stats-card" aria-label="우체국 주요 현황">
+            <div class="stat-item">
+              <span class="stat-num">3,300+</span>
+              <span class="stat-label">전국 우체국 및 취급국</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">100%</span>
+              <span class="stat-label">도서·산간 포함 전국 배달</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">예금·보험</span>
+              <span class="stat-label">국가 지급보장 안전 금융</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">1588-1300</span>
+              <span class="stat-label">우편·택배·금융 통합 상담</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 주요 업무 소개 (탭 기반) -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">CORE SERVICES</span>
+          <h2>우체국 4대 주요 업무 안내</h2>
+          <p>국민의 생활과 가장 맞닿아 있는 우편, 택배·소포, 금융, 공공서비스를 분야별로 살펴보세요.</p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="우체국 주요 업무 분류">
+          <button class="tab-btn active" role="tab" aria-selected="true" data-tab="mail">
+            ✉️ 우편 서비스
+          </button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="parcel">
+            📦 택배·소포
+          </button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="finance">
+            🏦 우체국 금융
+          </button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="public">
+            🤝 공공·생활서비스
+          </button>
+        </div>
+
+        <!-- 탭 패널: 우편 서비스 -->
+        <div class="tab-panel active" id="tab-mail" role="tabpanel">
+          <div class="card-grid">
+            <article class="service-card">
+              <div class="card-icon">📮</div>
+              <h3>일반·등기우편</h3>
+              <p>서신, 안내문, 중요 문서 등을 전국 어디서나 안전하게 전달합니다. 등기우편은 접수부터 배달까지 전 과정을 추적·증명합니다.</p>
+              <ul class="card-list">
+                <li>규격/비규격 일반우편</li>
+                <li>배달증명 · 내용증명(법적 효력 증빙)</li>
+                <li>익일특급 · 빠른 등기</li>
+              </ul>
+            </article>
+            <article class="service-card">
+              <div class="card-icon">✈️</div>
+              <h3>국제우편 (EMS)</h3>
+              <p>전 세계 190여 개국과 연결된 국제특급우편(EMS) 및 국제소포 서비스로 빠르고 안전한 해외 발송을 지원합니다.</p>
+              <ul class="card-list">
+                <li>EMS / EMS 프리미엄</li>
+                <li>국제 통상우편 · 소형포장물</li>
+                <li>온라인 사전통관 정보 입력 지원</li>
+              </ul>
+            </article>
+            <article class="service-card">
+              <div class="card-icon">💻</div>
+              <h3>전자우편 (e-그린우편)</h3>
+              <p>우체국 방문 없이 인터넷으로 문서 파일만 올리면 인쇄·봉투제작·발송까지 우체국이 대행하는 원스톱 서비스입니다.</p>
+              <ul class="card-list">
+                <li>대량 안내문 · 고지서 발송</li>
+                <li>경조사 카드 · 맞춤형 엽서</li>
+                <li>모바일 전자고지 연계</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <!-- 탭 패널: 택배·소포 -->
+        <div class="tab-panel" id="tab-parcel" role="tabpanel" hidden>
+          <div class="card-grid">
+            <article class="service-card">
+              <div class="card-icon">🚚</div>
+              <h3>방문접수 소포</h3>
+              <p>집이나 사무실에서 인터넷·모바일 앱으로 신청하면 집배원이 직접 방문하여 소포를 수거하고 익일 배달합니다.</p>
+              <ul class="card-list">
+                <li>모바일 앱 · 인터넷 간편 예약</li>
+                <li>현금 · 카드 · 간편결제 지원</li>
+                <li>도서·산간 추가 요금 없는 전국 단일 체계</li>
+              </ul>
+            </article>
+            <article class="service-card">
+              <div class="card-icon">🏪</div>
+              <h3>창구 소포 & 무인접수</h3>
+              <p>가까운 우체국 창구 또는 365코너 무인우편접수기에서 대기 시간 없이 빠르게 소포를 보낼 수 있습니다.</p>
+              <ul class="card-list">
+                <li>포장용 상자 · 완충재 현장 구매 가능</li>
+                <li>사전 접수 시 창구 요금 할인</li>
+                <li>착불소포 및 반품 서비스</li>
+              </ul>
+            </article>
+            <article class="service-card">
+              <div class="card-icon">❄️</div>
+              <h3>신선·특수 소포</h3>
+              <p>농수산물·냉장·냉동식품 등 신선도가 중요한 물품을 전용 포장 안내와 함께 신속하게 배송합니다.</p>
+              <ul class="card-list">
+                <li>아이스팩·스티로폼 박스 규격 안내</li>
+                <li>지역 특산물 우체국쇼핑 연계</li>
+                <li>안심소포(손해배상 한도 상향)</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <!-- 탭 패널: 우체국 금융 -->
+        <div class="tab-panel" id="tab-finance" role="tabpanel" hidden>
+          <div class="card-grid">
+            <article class="service-card">
+              <div class="card-icon">💰</div>
+              <h3>우체국 예금</h3>
+              <p>대한민국 정부가 원금과 이자를 전액 지급 보장하는 가장 안전한 서민 금융 서비스입니다.</p>
+              <ul class="card-list">
+                <li>입출금 통장 · 정기예금 · 적금</li>
+                <li>청년·소상공인·고령층 우대 상품</li>
+                <li>전국 우체국 및 ATM 수수료 혜택</li>
+              </ul>
+            </article>
+            <article class="service-card">
+              <div class="card-icon">🛡️</div>
+              <h3>우체국 보험</h3>
+              <p>국영 보험으로서 합리적인 보험료로 국민의 질병, 상해, 노후를 든든하게 대비할 수 있습니다.</p>
+              <ul class="card-list">
+                <li>실손의료비 · 암 · 건강보험</li>
+                <li>어린이 · 연금 · 저축성 보험</li>
+                <li>공익형 무료 상해보험 지원</li>
+              </ul>
+            </article>
+            <article class="service-card">
+              <div class="card-icon">💳</div>
+              <h3>체크카드 & 생활금융</h3>
+              <p>일상 소비에 맞춘 캐시백·포인트 혜택의 체크카드와 공과금 수납, 해외송금 서비스를 제공합니다.</p>
+              <ul class="card-list">
+                <li>잇다(itda) 페이 · 모바일뱅킹</li>
+                <li>지방세 · 공과금 · 범칙금 수납</li>
+                <li>안전하고 빠른 해외송금</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <!-- 탭 패널: 공공·생활서비스 -->
+        <div class="tab-panel" id="tab-public" role="tabpanel" hidden>
+          <div class="card-grid">
+            <article class="service-card">
+              <div class="card-icon">🏠</div>
+              <h3>복지등기 우편서비스</h3>
+              <p>집배원이 위기가구 의심 세대에 복지 안내 등기를 직접 배달하며 안부를 확인해 지자체와 연결하는 사회안전망 사업입니다.</p>
+              <ul class="card-list">
+                <li>전국 지자체 협력 복지 사각지대 발굴</li>
+                <li>독거노인·취약계층 안부 살피미</li>
+                <li>긴급 복지지원 연계</li>
+              </ul>
+            </article>
+            <article class="service-card">
+              <div class="card-icon">📱</div>
+              <h3>우체국 알뜰폰</h3>
+              <p>중소 알뜰폰 사업자와 제휴하여 통신비 부담을 낮춘 합리적인 요금제를 전국 우체국 창구에서 쉽게 가입할 수 있습니다.</p>
+              <ul class="card-list">
+                <li>시니어·청소년·데이터 무제한 요금제</li>
+                <li>오프라인 창구 대면 상담 지원</li>
+                <li>약정 없는 합리적 통신비</li>
+              </ul>
+            </article>
+            <article class="service-card">
+              <div class="card-icon">🌱</div>
+              <h3>지역상생 & 공익사업</h3>
+              <p>우체국쇼핑을 통한 농어촌 판로 지원, 다회용기·친환경 전기이륜차 도입 등 ESG 공공가치를 실현합니다.</p>
+              <ul class="card-list">
+                <li>우체국쇼핑 지역 특산물 직거래</li>
+                <li>친환경 배송 차량 확대</li>
+                <li>우체국공익재단 취약계층 지원</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 실용 도구: 요금 계산기 & 배송조회 -->
+    <section id="tools" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">SMART TOOLS</span>
+          <h2>빠른 요금 계산 & 배송조회</h2>
+          <p>우체국 방문 전 예상 요금을 계산해 보거나, 등기·택배 배송 현황을 바로 확인해 보세요.</p>
+        </div>
+
+        <div class="tools-grid">
+          <!-- 간편 요금 계산기 -->
+          <div class="tool-card">
+            <h3>🧮 간편 우편·소포 요금 계산기</h3>
+            <p class="tool-desc">서비스 종류와 무게를 선택하면 기본 예상 요금을 안내합니다. (참고용)</p>
+
+            <form id="rateForm" class="tool-form">
+              <div class="form-group">
+                <label for="serviceType">서비스 종류</label>
+                <select id="serviceType" required>
+                  <option value="regular">일반우편 (규격)</option>
+                  <option value="registered">등기우편 (일반)</option>
+                  <option value="parcel">국내 소포 (창구 기준)</option>
+                  <option value="ems">국제특급 (EMS 기본권역)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="weightSelect">무게 구간</label>
+                <select id="weightSelect" required>
+                  <option value="light">가벼움 (25g 이하 / 소포 2kg 이하)</option>
+                  <option value="medium">보통 (50g 이하 / 소포 5kg 이하)</option>
+                  <option value="heavy">무거움 (100g 이하 / 소포 10kg 이하)</option>
+                  <option value="extra">대형 (250g 이하 / 소포 20kg 이하)</option>
+                </select>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">예상 요금 확인하기</button>
+            </form>
+
+            <div id="rateResult" class="tool-result" aria-live="polite" hidden>
+              <span class="result-label">예상 기본 요금</span>
+              <strong class="result-value" id="rateValue">430원</strong>
+              <p class="result-note" id="rateNote"></p>
+            </div>
+          </div>
+
+          <!-- 등기·택배 배송조회 데모 -->
+          <div class="tool-card">
+            <h3>🔍 등기·택배 배송조회</h3>
+            <p class="tool-desc">등기번호 또는 송장번호 13자리를 입력하면 배송 단계를 확인할 수 있습니다.</p>
+
+            <form id="trackForm" class="tool-form">
+              <div class="form-group">
+                <label for="trackingNumber">등기·송장번호 (13자리)</label>
+                <div class="input-row">
+                  <input
+                    type="text"
+                    id="trackingNumber"
+                    placeholder="예: 6801234567890"
+                    maxlength="13"
+                    required
+                  />
+                  <button type="button" id="sampleTrackBtn" class="btn btn-outline">샘플 입력</button>
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">배송 현황 조회</button>
+            </form>
+
+            <div id="trackResult" class="track-result" aria-live="polite" hidden>
+              <div class="track-header">
+                <span class="track-badge" id="trackStatusBadge">배달완료</span>
+                <span class="track-id" id="trackIdDisplay"></span>
+              </div>
+              <ul class="track-timeline" id="trackTimeline"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 공공 가치 배너 -->
+    <section id="public-value" class="section">
+      <div class="container">
+        <div class="banner-box">
+          <div class="banner-text">
+            <span class="banner-tag">PUBLIC MISSION</span>
+            <h2>우체국은 단순한 배달을 넘어<br />국민의 삶과 안전을 연결합니다</h2>
+            <p>
+              수익성이 낮아 민간이 닿기 어려운 도서·산간 지역까지 동일한 요금으로 보편적 우정서비스를 제공하며,
+              복지등기·금융안전망·공익보험을 통해 대한민국의 든든한 생활 인프라 역할을 수행합니다.
+            </p>
+          </div>
+          <div class="banner-highlights">
+            <div class="highlight-item">
+              <strong>보편적 서비스</strong>
+              <span>대한민국 어디든 차별 없는 우편·소포 전달</span>
+            </div>
+            <div class="highlight-item">
+              <strong>안전한 국영 금융</strong>
+              <span>예금·보험 전액 국가 지급보장</span>
+            </div>
+            <div class="highlight-item">
+              <strong>따뜻한 복지 연계</strong>
+              <span>집배원 네트워크를 통한 위기가구 발굴</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 자주 묻는 질문 (FAQ) -->
+    <section id="faq" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">FAQ</span>
+          <h2>자주 묻는 질문</h2>
+          <p>국민 여러분이 우체국 이용 시 가장 많이 궁금해하시는 내용을 정리했습니다.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>우체국 창구 운영시간은 어떻게 되나요?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>일반 우체국 우편 창구는 평일 09:00 ~ 18:00, 금융 창구는 평일 09:00 ~ 16:30까지 운영됩니다. (점심시간 교대 근무 여부 및 365코너 ATM/무인접수기 운영시간은 지점별로 다를 수 있습니다.)</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>택배(소포)로 보낼 수 없는 금지 물품이 있나요?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>현금, 유가증권, 폭발성·인화성 물질(부탄가스, 배터리 단독 등), 부패하기 쉬운 물품(적절한 냉장 포장 미비 시), 법령상 금지된 물품 등은 접수할 수 없습니다.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>우체국 예금은 다른 은행과 어떤 점이 다른가요?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>우체국 예금은 「우체국예금·보험에 관한 법률」에 따라 대한민국 정부가 원금과 이자를 전액 지급 보장하므로 예금자보호한도 제한 없이 안전하게 이용하실 수 있습니다.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>내용증명은 어떻게 이용하나요?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>동일한 내용의 문서 3통(수취인용, 발송인용, 우체국 보관용)을 작성해 우체국 창구에 제출하거나, 인터넷우체국 전자내용증명을 통해 온라인으로 간편하게 발송할 수 있습니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>대한민국 우체국 국민 정보전달 포털</strong>
+        <p>본 포털은 우체국의 주요 업무(우편, 택배·소포, 금융, 공공서비스)를 국민에게 알기 쉽게 소개하기 위해 제작된 안내 페이지입니다.</p>
+      </div>
+      <div class="footer-info">
+        <p>우편·택배·금융 고객센터: <strong>1588-1300</strong> (평일 09:00~18:00)</p>
+        <p class="copyright">© 2026 Korea Post Information Portal. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
